@@ -1,0 +1,28 @@
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Sensitive files and credentials
+*.pem
+*.key
+kubeconfig
+kubeconfig.*
+credentials
+credentials.*
+secrets/
+**/secret.yaml
+**/secrets.yaml
+
+# Local Kubernetes configuration
+.kube/
