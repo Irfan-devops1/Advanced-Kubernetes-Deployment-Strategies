@@ -44,8 +44,6 @@ Each strategy was implemented independently, tested through application response
 
 ## 2. Deployment Strategy 1 – Rolling Update
 
-\<details> \<summary>\<strong>View Rolling Update overview\</strong>\</summary>
-
 Rolling Update gradually replaces existing application Pods with new-version Pods without requiring the entire application to stop.
 
 **Implementation highlights:**
@@ -63,9 +61,6 @@ Rolling Update gradually replaces existing application Pods with new-version Pod
 **Screenshots:** [View Rolling Update Screenshots](https://github.com/Irfan-devops1/Advanced-Kubernetes-Deployment-Strategies/tree/main/screenshots/rolling-update)
 
 ## 3. Deployment Strategy 2 – Blue-Green Deployment
-
-\<details>
-\<summary>\<strong>View Blue-Green overview\</strong>\</summary>
 
 Blue-Green deployment maintains two separate application environments. The existing Blue environment continues to serve production traffic while the Green environment runs the new application version.
 
@@ -87,8 +82,6 @@ Production traffic is switched by changing the Kubernetes Service selector.
 **Screenshots:** [View Blue-Green Screenshots](https://github.com/Irfan-devops1/Advanced-Kubernetes-Deployment-Strategies/tree/main/screenshots/blue-green)
 
 ## 4. Deployment Strategy 3 – Canary Deployment
-
-\<details> \<summary>\<strong>View Canary overview\</strong>\</summary>
 
 Canary deployment introduces a new application version alongside the existing Stable version. Replica counts are adjusted to influence the approximate distribution of requests through a shared Kubernetes Service.
 
