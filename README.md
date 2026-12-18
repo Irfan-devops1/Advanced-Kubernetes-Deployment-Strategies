@@ -185,6 +185,7 @@ Advanced-Kubernetes-Deployment-Strategies/
     ├── rolling-update/
     ├── blue-green/
     └── canary/
+```
 
 *The tree shows the principal project files and folders; additional manifests and documentation may also be present.*
 
