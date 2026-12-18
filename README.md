@@ -1,5 +1,7 @@
 # Advanced Kubernetes Deployment Strategies on AWS EKS
 
+## Project Architecture
+
 ![Overall Project Architecture](screenshots/advanced-kubernetes-deployment-strategies-architecture-irfan-ahmad.png)
 
 
@@ -9,53 +11,7 @@ A practical implementation of three production-oriented Kubernetes deployment st
 
 This project demonstrates application releases, version upgrades, traffic management, deployment verification, and rollback using Kubernetes Deployments and Services.
 
----
 
-## Project Architecture
-
-The following diagram provides an overview of the three deployment strategies implemented in this project.
-
-```mermaid
-flowchart TB
-    USER(["End Users"])
-
-    subgraph AWS["AWS Cloud - ap-south-1"]
-        subgraph EKS["Amazon EKS Cluster"]
-            subgraph ROLLING["1. Rolling Update"]
-                R1["Application V1"]
-                R2["Application V2"]
-                R1 -->|"Gradual Pod Replacement"| R2
-            end
-
-            subgraph BG["2. Blue-Green Deployment"]
-                BLUE["Blue Environment<br/>V1"]
-                GREEN["Green Environment<br/>V2"]
-                BGSVC["Production Service<br/>Selector Switch"]
-                BLUE --> BGSVC
-                GREEN --> BGSVC
-            end
-
-            subgraph CANARY["3. Canary Deployment"]
-                STABLE["Stable Deployment<br/>V1"]
-                CAN["Canary Deployment<br/>V2"]
-                CSVC["Shared Kubernetes Service"]
-                STABLE --> CSVC
-                CAN --> CSVC
-            end
-        end
-
-        NODES["EKS Worker Nodes"]
-        ADMIN["EC2 Administration Server<br/>kubectl"]
-        REGISTRY["Docker Hub<br/>Container Images"]
-    end
-
-    USER --> ROLLING
-    USER --> BGSVC
-    USER --> CSVC
-    ADMIN --> EKS
-    REGISTRY -.-> EKS
-    EKS --> NODES
-```
 
 ### Three Deployment Strategies
 
@@ -102,11 +58,9 @@ Rolling Update gradually replaces existing application Pods with new-version Pod
 - Inspected rollout history and ReplicaSets.
 - Executed rollback and restored V1.
 
-**Documentation:** [Rolling Update README](kubernetes/rolling-update/README.md)
+**Documentation:** [Rolling Update README](https://github.com/Irfan-devops1/Advanced-Kubernetes-Deployment-Strategies/blob/main/kubernetes/rolling-update/README.md)
 
-**Screenshots:** `screenshots/rolling-update/`
-
-\</details>
+**Screenshots:** [View Rolling Update Screenshots](https://github.com/Irfan-devops1/Advanced-Kubernetes-Deployment-Strategies/tree/main/screenshots/rolling-update)
 
 ## 3. Deployment Strategy 2 – Blue-Green Deployment
 
@@ -128,11 +82,9 @@ Production traffic is switched by changing the Kubernetes Service selector.
 - Performed rollback from Green to Blue.
 - Verified restored Blue application responses.
 
-**Documentation:** [Blue-Green README](kubernetes/blue-green/README.md)
+**Documentation:** [Blue-Green README](https://github.com/Irfan-devops1/Advanced-Kubernetes-Deployment-Strategies/blob/main/kubernetes/blue-green/README.md)
 
-**Screenshots:** `screenshots/blue-green/`
-
-\</details>
+**Screenshots:** [View Blue-Green Screenshots](https://github.com/Irfan-devops1/Advanced-Kubernetes-Deployment-Strategies/tree/main/screenshots/blue-green)
 
 ## 4. Deployment Strategy 3 – Canary Deployment
 
@@ -163,13 +115,10 @@ Canary deployment introduces a new application version alongside the existing St
 
 **Important:** These are replica-based approximate distributions, not guaranteed weighted request percentages. A standard Kubernetes Service does not provide exact percentage-based traffic routing.
 
-**Documentation:** [Canary README](kubernetes/canary/README.md)
+**Documentation:** [Canary README](https://github.com/Irfan-devops1/Advanced-Kubernetes-Deployment-Strategies/blob/main/kubernetes/canary/README.md)
 
-**Screenshots:** `screenshots/canary/`
+**Screenshots:** [View Canary Screenshots](https://github.com/Irfan-devops1/Advanced-Kubernetes-Deployment-Strategies/tree/main/screenshots/canary)
 
-\</details>
-
----
 
 ## 5. Technology Stack
 
