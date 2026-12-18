@@ -5,6 +5,11 @@
 ![Overall Project Architecture](screenshots/advanced-kubernetes-deployment-strategies-architecture-irfan-ahmad.png)
 
 
+## Installation Guide
+
+For prerequisites, AWS EKS configuration, and step-by-step deployment instructions covering all three strategies, see the **[Installation Guide](installation-guide.md)**.
+
+
 **A Hands-On Kubernetes Project by Irfan Ahmad | DevOps Engineer**
 
 A practical implementation of three production-oriented Kubernetes deployment strategies on **Amazon Elastic Kubernetes Service (Amazon EKS)**: Rolling Update, Blue-Green Deployment, and Canary Deployment.
@@ -148,6 +153,8 @@ The project uses Amazon EKS as the Kubernetes platform and an EC2 administration
 Advanced-Kubernetes-Deployment-Strategies/
 │
 ├── README.md
+├── installation-guide.md
+├── LICENSE
 │
 ├── application/
 │   ├── server.js
@@ -157,7 +164,6 @@ Advanced-Kubernetes-Deployment-Strategies/
 │   └── Dockerfile.canary
 │
 ├── kubernetes/
-│   │
 │   ├── rolling-update/
 │   │   ├── README.md
 │   │   ├── deployment.yaml
@@ -175,18 +181,10 @@ Advanced-Kubernetes-Deployment-Strategies/
 │       ├── canary-deployment.yaml
 │       └── service.yaml
 │
-├── argocd/
-│
-├── jenkins/
-│
 └── screenshots/
-    │
     ├── rolling-update/
-    │
     ├── blue-green/
-    │
     └── canary/
-```
 
 *The tree shows the principal project files and folders; additional manifests and documentation may also be present.*
 
