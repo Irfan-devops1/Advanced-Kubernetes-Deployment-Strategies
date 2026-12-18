@@ -229,8 +229,6 @@ This project covers the following three Kubernetes deployment strategies:
 2. Blue-Green Deployment
 3. Canary Deployment
 
-**Progressive Delivery is intentionally excluded from this project.**
-
 The focus is on understanding and implementing these three deployment approaches using Kubernetes Deployments, Services, replica management, application verification, and rollback.
 
 ## 11. Key Learnings
@@ -250,12 +248,12 @@ Through this hands-on implementation, I gained practical experience with:
 
 ## 12. Author
 
-**Irfan Ahmad**
-DevOps Engineer
+**Irfan Ahmad**  
+**DevOps Engineer**
 
-GitHub: [Irfan-devops1](https://github.com/Irfan-devops1)
+**GitHub:** [Irfan-devops1](https://github.com/Irfan-devops1)
 
-**Project:** Advanced Kubernetes Deployment Strategies on AWS EKS
+**Repository:** [Advanced-Kubernetes-Deployment-Strategies](https://github.com/Irfan-devops1/Advanced-Kubernetes-Deployment-Strategies)
 
 ---
 
